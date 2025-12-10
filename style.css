@@ -1,0 +1,168 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, sans-serif;
+    background-color: #fff8f0; 
+    color: #4B2E00; 
+}
+
+.body-background {
+
+}
+
+.header {
+    background-color: #FFA500; 
+    padding: 10px 0;
+}
+
+.navbar a {
+    color: #fff; 
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+.main-content {
+    padding: 20px;
+    background-color: #fff; 
+    margin: 0 auto;
+    max-width: 800px;
+    border-radius: 8px;
+}
+
+.welcome-title {
+    font-family: Verdana, sans-serif;
+    color: #8B4513; 
+    text-align: center;
+}
+
+.image-container {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.orange-line {
+    width: 110%;
+    height: 5px;
+    background-color: orange;
+    border: none;
+    margin: 20px 0;
+}
+
+.footer {
+    background-color: #FFA500; 
+    text-align: center;
+    padding: 10px 0;
+    font-size: 14px;
+    color: #fff;
+}
+/* Общие стили для всей страницы */
+body {
+  background-color: #ffffe0; /* светло-желтый фон страницы */
+  font-family: Verdana, sans-serif; /* тип шрифта */
+  color: #8B0000; /* темно-красный цвет текста по умолчанию */
+  margin: 0;
+  padding: 0;
+}
+
+/* Заголовки */
+h1 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  color: #8B0000; /* можно оставить, или выбрать другой цвет */
+  background-color: #f0f0f0; /* фон для h1, по желанию */
+  padding: 10px;
+  text-align: center;
+}
+
+h2 {
+  font-family: Arial, sans-serif;
+  font-size: 28px;
+  color: #8B0000;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+h3 {
+  font-family: Arial, sans-serif;
+  font-size: 22px;
+  color: #8B0000;
+  margin-top: 15px;
+  margin-bottom: 8px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+a {
+  color: #8B0000;
+  text-decoration: none;
+  font-weight: bold;
+}
+a:hover {
+  text-decoration: underline;
+  color: #ff0000; 
+}
+
+
+.sidebar {
+  position: fixed; 
+  top: 0;
+  left: 0; 
+  width: 220px; 
+  height: 100%; 
+  background-color: #FFEFD5; 
+  padding: 20px;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.3);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
+
+.sidebar a {
+  display: block;
+  width: 100%;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  color: #8B4513; 
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.sidebar a:hover {
+  background-color: #D2B48C; 
+}
+.content {
+  background: #F4A460; 
+  width: 75%;
+  height: auto; 
+  margin: 20px auto; 
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  box-sizing: border-box;
+  text-align: center;
+  border-radius: 8px; 
+}
+
+.parent {
+  display: inline-block; 
+  width: 23%; 
+  height: auto;
+  vertical-align: top;
+  margin: 1%;
+  background-color: #FFE4B5; 
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}

@@ -1,0 +1,99 @@
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<title>Заказать продукцию MBAND</title>
+<link rel="stylesheet" href="CSS/style.css">
+<style>
+ 
+  body {
+    margin: 0;
+    background-color: #FAF0E6;
+    font-family: Arial, sans-serif;
+  }
+
+  
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 220px;
+    height: 100%;
+    background-color: #D2691E;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    z-index: 1000;
+  }
+  .sidebar a {
+    display: block;
+    margin-bottom: 15px;
+    padding: 8px 12px;
+    color: #fff8dc;
+    text-decoration: none;
+    border-radius: 4px;
+  }
+  .sidebar a.active {
+    background-color: #8B4513;
+  }
+
+  
+  .main {
+    margin-left: 240px; 
+    padding: 20px;
+  }
+
+  
+  .page-title {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+ 
+  .order-form {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+  }
+ 
+  .order-form p {
+    font-family: Arial;
+    color: #333;
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+
+<nav class="sidebar">
+  <a href="index.html">Главная</a>
+  <a href="info.html">Общая информация</a>
+  <a href="history.html">История</a>
+  <a href="film.html">Фильмография</a>
+  <a href="disc.html">Дискография</a>
+  <a href="links.html">Источники</a>
+  <a href="order.html" class="active">Заказать</a>
+  <a href="contact.html">Контакты</a>
+</nav>
+
+<div class="main">
+  <h1 class="page-title"><em>Заказать продукцию MBAND</em></h1>
+  <section class="order-form">
+    <p><strong>Заполните форму ниже для заказа мерча и дисков MBAND</strong></p>
+    <iframe src="https://docs.google.com/forms/d/1B70u1XE4uy4fzOGGCt5yjEZJmLXcvb7aonM7CzMVtTE/viewform?embedded=true" 
+            width="640" 
+            height="800" 
+            frameborder="0" 
+            marginheight="0" 
+            marginwidth="0" 
+            style="border:none;">
+        Загрузка...
+    </iframe>
+    <p style="font-family: Arial; color:#333; font-size:14px">
+      После отправки формы с вами свяжутся для подтверждения заказа
+    </p>
+  </section>
+</div>
+
+</body>
+</html>

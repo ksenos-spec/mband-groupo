@@ -1,0 +1,126 @@
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<title>Фильмография</title>
+<link rel="stylesheet" href="CSS/style.css">
+<style>
+  body {
+    margin: 0;
+    background-color: #FAF0E6;
+    font-family: Arial, sans-serif;
+  }
+
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 220px;
+    height: 100%;
+    background-color: #D2691E;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    z-index: 1000;
+  }
+  .sidebar a {
+    display: block;
+    margin-bottom: 15px;
+    padding: 8px 12px;
+    color: #fff8dc;
+    text-decoration: none;
+    border-radius: 4px;
+  }
+  .sidebar a.active {
+    background-color: #8B4513;
+  }
+
+  .main {
+    margin-left: 240px; 
+    padding: 20px;
+  }
+
+  .page-title {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .film-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 auto;
+  }
+
+  .film-table th, .film-table td {
+    border: 2px solid #8B0000; 
+    padding: 10px;
+    text-align: center;
+  }
+
+  .film-table th {
+    background-color: #ffe0b2;
+  }
+
+  .table-container {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+</style>
+</head>
+<body>
+
+<nav class="sidebar">
+  <a href="index.html">Главная</a>
+  <a href="info.html">Общая информация</a>
+  <a href="history.html">История</a>
+  <a href="film.html" class="active">Фильмография</a>
+  <a href="disc.html">Дискография</a>
+  <a href="links.html">Источники</a>
+  <a href="shop.html">Заказать</a>
+  <a href="contact.html">Контакты</a>
+</nav>
+
+<div class="main">
+  <h1 class="page-title"><em>Фильмография</em></h1>
+  <div class="table-container">
+    <table class="film-table">
+      <thead>
+        <tr>
+          <th>Год</th>
+          <th>Название</th>
+          <th>Афиша</th>
+          <th>Примечание</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>2016</td>
+          <td>Попробуй, почувствуй</td>
+          <td><img src="136.jpg" width="150" alt="Рекламный ролик Coca-Cola"></td>
+          <td>Рекламный ролик Coca-Cola</td>
+        </tr>
+        <tr>
+          <td>2016</td>
+          <td>Балерина</td>
+          <td><img src="137.jpg" width="130" alt="Исполнение заклчительной песни мультфильма"></td>
+          <td>Исполнение заключительной песни мультфильма</td>
+        </tr>
+        <tr>
+          <td>2016</td>
+          <td>Все исправить</td>
+          <td><img src="138.jpg" width="100" alt="Комедия, мелодрама"></td>
+          <td>Комедия, мелодрама. Участники группы как снимались в фильме, так и написали песни для него</td>
+        </tr>
+        <tr>
+          <td>2016</td>
+          <td>Губка боб квадратные штаны</td>
+          <td><img src="139.jpg" width="150" alt="Озвучка серии"></td>
+          <td>Озвучка серии</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+</body>
+</html>

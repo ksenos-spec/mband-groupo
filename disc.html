@@ -1,0 +1,95 @@
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<title>Дискография</title>
+<link rel="stylesheet" href="CSS/style.css">
+<style>
+  body {
+    margin: 0;
+    background-color: #FAF0E6;
+    font-family: Arial, sans-serif;
+  }
+
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 220px;
+    height: 100%;
+    background-color: #D2691E;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    z-index: 1000;
+  }
+  .sidebar a {
+    display: block;
+    margin-bottom: 15px;
+    padding: 8px 12px;
+    color: #fff8dc;
+    text-decoration: none;
+    border-radius: 4px;
+  }
+  .sidebar a.active {
+    background-color: #8B4513;
+  }
+
+  .main {
+    margin-left: 240px; 
+    padding: 20px;
+  }
+
+  .page-title {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .albums-section {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .albums-section h2 {
+    margin-top: 20px;
+    color: #8B4513;
+  }
+
+  .download-link {
+    color: #8B0000;
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+
+<nav class="sidebar">
+  <a href="index.html">Главная</a>
+  <a href="info.html">Общая информация</a>
+  <a href="history.html">История</a>
+  <a href="film.html">Фильмография</a>
+  <a href="disc.html" class="active">Дискография</a>
+  <a href="links.html">Источники</a>
+  <a href="shop.html">Заказать</a>
+  <a href="contact.html">Контакты</a>
+</nav>
+
+<div class="main">
+  <h1 class="page-title"><em>Дискография</em></h1>
+  <section class="albums-section">
+    <h2>Альбомы</h2>
+    <p><strong>2016</strong></p>
+    <ul>
+      <li>«Без фильтров» — <a href="https://rus.hitmotop.com/album/588610" class="download-link" target="_blank" rel="noopener noreferrer">Скачать</a></li>
+      <li>«Акустика» — <a href="https://rus.mp3xa.me/mp3_albums/126519-mband-akustika.html" class="download-link" target="_blank" rel="noopener noreferrer">Скачать</a></li>
+    </ul>
+    <p><strong>2018</strong></p>
+    <ul>
+      <li>«Грубый возраст» — <a href="https://rus.hitmotop.com/song/56988492" class="download-link" target="_blank" rel="noopener noreferrer">Скачать</a></li>
+      <li>ZANOVO-EP — <a href="https://rus.hitmotop.com/song/60630026" class="download-link" target="_blank" rel="noopener noreferrer">Скачать</a></li>
+    </ul>
+  </section>
+</div>
+
+</body>
+</html>

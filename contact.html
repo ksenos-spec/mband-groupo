@@ -1,0 +1,124 @@
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<title>Контакты MBAND</title>
+<link rel="stylesheet" href="CSS/style.css">
+<style>
+  
+  body {
+    margin: 0;
+    background-color: #FAF0E6;
+    font-family: Arial, sans-serif;
+  }
+
+  
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 220px;
+    height: 100%;
+    background-color: #D2691E;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    overflow-y: auto;
+    z-index: 1000;
+  }
+  .sidebar a {
+    display: block;
+    margin-bottom: 15px;
+    padding: 8px 12px;
+    color: #fff8dc;
+    text-decoration: none;
+    border-radius: 4px;
+  }
+  .sidebar a.active {
+    background-color: #8B4513;
+  }
+
+ 
+  .main {
+    margin-left: 240px; 
+    padding: 20px;
+  }
+
+ 
+  .contact-block, .map-section, .additional-contacts {
+    max-width: 800px;
+    margin: 20px auto;
+  }
+
+  /* Заголовки */
+  h2 {
+    margin-top: 0;
+  }
+
+ 
+  a.button {
+    display: inline-block;
+    background-color: #8B0000;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+  }
+  a.telegram {
+    background-color: #0088cc;
+  }
+
+ 
+  .additional-contacts p {
+    margin: 8px 0;
+  }
+</style>
+</head>
+<body>
+
+<nav class="sidebar">
+  <a href="index.html">Главная</a>
+  <a href="info.html">Общая информация</a>
+  <a href="history.html">История</a>
+  <a href="film.html">Фильмография</a>
+  <a href="disc.html">Дискография</a>
+  <a href="shop.html">Заказать</a>
+  <a href="links.html">Источники</a>
+  <a href="contacts.html" class="active">Контакты</a>
+</nav>
+
+<div class="main">
+  <h1 class="page-title"><em>Контакты MBAND</em></h1>
+
+  <section class="contact-block" style="background-color: #f0f8ff; padding: 20px; border-radius: 10px;">
+    <h2>📧 Написать нам на Email</h2>
+    <p>Отправьте нам письмо с вопросами или предложениями</p>
+    <a href="mailto:mband@example.com?subject=Вопрос о группе MBAND&body=Здравствуйте! Я хотел бы узнать..." 
+       class="button" style="background-color: #8B0000;">Написать письмо</a>
+    <p style="font-size: 14px; color: #666; margin-top: 10px;">mband@example.com</p>
+  </section>
+
+  <section class="contact-block" style="background-color: #f0fff0; padding: 20px; border-radius: 10px;">
+    <h2>💬 Написать в Telegram</h2>
+    <p>Свяжитесь с нами через Telegram для быстрого ответа</p>
+    <a href="https://t.me/mband_official" target="_blank" class="button telegram">Написать в Telegram</a>
+    <p style="font-size: 14px; color: #666; margin-top: 10px;">@mband_official</p>
+  </section>
+
+  <section class="map-section" style="background-color: #fff0f5; padding: 20px; border-radius: 10px;">
+    <h2>📍 Наш офис на карте</h2>
+    <p>Москва, ул. Новый Арбат, 25</p>
+    <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3Aab3c9af9354b10a9882346c3bc4a0acc0bc23b3850664a8734efa35b9c302912&amp;source=constructor" width="100%" height="400" frameborder="0"></iframe>
+  </section>
+
+  <section class="additional-contacts" style="background-color: #fffacd; padding: 15px; border-radius: 10px;">
+    <h3>📞 Другие способы связи</h3>
+    <p><strong>Телефон:</strong> +7 (495) 123-45-67</p>
+    <p><strong>ВКонтакте:</strong> <a href="https://vk.com/mband" target="_blank">vk.com/mband</a></p>
+    <p><strong>Режим работы:</strong> Пн-Пт: 10:00-18:00</p>
+  </section>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,167 @@
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<title>Общая информация</title>
+<link rel="stylesheet" href="CSS/style.css">
+
+<style type="text/css">
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  /* Боковое меню слева */
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 220px; /* ширина меню */
+    height: 100%;
+    background-color: #A0522D; /* тот же цвет, что и header */
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    z-index: 1000;
+  }
+
+  /* Ссылки меню */
+  .sidebar a {
+    display: block;
+    margin-bottom: 15px;
+    padding: 8px 12px;
+    color: #fff8dc;
+    text-decoration: none;
+    border-radius: 4px;
+  }
+
+  /* выделение активной страницы */
+  .sidebar a.active {
+    background-color: #D2691E;
+  }
+
+
+  .main-content {
+    margin-left: 240px;
+    padding: 20px;
+  }
+
+  #panorama {
+    width: 100%;
+    height: 150px;
+    overflow: hidden;
+    margin: 20px 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3), 0 16px 20px rgba(0,0,0,0.2);
+  }
+
+  section {
+    padding: 20px;
+    max-width: 1300px;
+    margin: 0 auto;
+  }
+
+  .textcols-item {
+    white-space: normal;
+    display: inline-block;
+    width: 44%;
+    border-width: 20px;
+    border-style: outset;
+    border-color: #D2691E; 
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    vertical-align: top;
+    background: #F4A261; 
+    padding: 15px;
+    margin: 10px auto;
+  }
+
+  img.fig {
+    float: left;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid #fff; 
+    margin-right: 15px;
+    object-fit: cover;
+  }
+  h2 {
+    color: #D2691E; 
+  }
+  p {
+    color: #333; 
+    line-height: 1.4;
+  }
+</style>
+</head>
+<body style="background-color:#FAF0E6; margin:0;">
+
+
+<nav class="sidebar">
+  <a href="index.html">Главная</a>
+  <a href="info.html" class="active">Общая информация</a>
+  <a href="history.html">История</a>
+  <a href="film.html">Фильмография</a>
+  <a href="disc.html">Дискография</a>
+  <a href="links.html">Источники</a>
+  <a href="shop.html">Заказать</a>
+  <a href="contact.html">Контакты</a>
+</nav>
+
+<div id="panorama" style="margin-left:220px;"> 
+  <div>
+    <img src="panorama.jpg" alt="Панорама" style="width:100%; height:100%; object-fit:cover;">
+  </div>
+</div>
+
+<div class="main-content">
+<main class="main-content" style="max-width:1300px; margin:auto; padding:20px;">
+
+  <section>
+    <h1 style="text-align:center; color:#D2691E;">Общая информация</h1>
+    <p><strong>Название:</strong> "MBAND"</p>
+    <p><strong>Страна:</strong> Россия (г. Москва)</p>
+    <p><strong>Годы:</strong> 2014-2020</p>
+    <p><strong>Жанр:</strong> поп, поп-рэп, данс-поп, поп-рок</p>
+    <p><strong>Лейблы:</strong> Velvet Music (2014-2017), Meladze Music (2017-2020)</p>
+    <p><strong>Награды и премии:</strong> Золотой граммофон, Песня года, Премия RU.TV, «Российский музыкальный прорыв года»...</p>
+    <p><strong>Состав группы:</strong></p>
+    <ol>
+      <li>Владислав Рамм (2014-2015)</li>
+      <li>Анатолий Цой (2014-2020)</li>
+      <li>Артем Пиндюра (2014-2020)</li>
+      <li>Никита Киоссе (2014-2020)</li>
+    </ol>
+    <p>После распада группы, каждый начал сольную карьеру.</p>
+  </section>
+
+  <section>
+    <h2 style="text-align:center; color:#D2691E;">Участники группы</h2>
+    <article class="textcols">
+      <div class="textcols-item">
+        <h3>Владислав Рамм</h3>
+        <img src="vlad.jpg" alt="Владислав Рамм" class="fig" style="border-radius:20%; border:4px dashed #fff;">
+      </div>
+      <div class="textcols-item">
+        <h3>Анатолий Цой</h3>
+        <img src="anatoly.jpg" alt="Анатолий Цой" class="fig" style="border-radius:20%; border:4px dashed #fff;">
+      </div>
+      <div class="textcols-item">
+        <h3>Артем Пиндюра</h3>
+        <img src="artem.jpg" alt="Артем Пиндюра" class="fig" style="border-radius:20%; border:4px dashed #fff;">
+      </div>
+      <div class="textcols-item">
+        <h3>Никита Киоссе</h3>
+        <img src="nikita.jpg" alt="Никита Киоссе" class="fig" style="border-radius:20%; border:4px dashed #fff;">
+      </div>
+    </article>
+  </section>
+</main>
+<hr style="border: none; border-top: 2px solid #D2691E; margin: 30px 0;">
+<footer class="footer" style="background-color:#A0522D; text-align:center; padding:10px; color:#fff8dc;">
+  &copy; Все права защищены.
+</footer>
+
+</div>
+
+</body>
+</html>
